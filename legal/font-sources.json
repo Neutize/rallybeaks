@@ -1,0 +1,14 @@
+{
+  "Barlow700.woff2": [
+    "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3t-4s51ostz0rdg.woff2",
+    "98aa8b5c2582107d73a6f1254f08b152b0c037ae5626a902dd44af8c781e0e6d"
+  ],
+  "Barlow800.woff2": [
+    "https://fonts.gstatic.com/s/barlow/v13/7cHqv4kjgoGqM7E3q-0s51ostz0rdg.woff2",
+    "621caf4a8ff40e97b7b6f8571cfb9dbe7062c2c4fff9d341297834bba0df3e41"
+  ],
+  "BarlowCondensed900.woff2": [
+    "https://fonts.gstatic.com/s/barlowcondensed/v13/HTxyL3I-JCGChYJ8VI-L6OO_au7B6xTrW3bmu4kGQLhExw.woff2",
+    "83282bcfc9df534b070d8231f10e511ba0c60ae63af9b5e096e4de089454bc88"
+  ]
+}

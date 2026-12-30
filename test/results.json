@@ -1,0 +1,79 @@
+{
+  "compiler": "Kotlin/JS 2.4.10-release-377",
+  "ide": "IntelliJ IDEA 2026.3.2, IC-263.9005.84",
+  "unit_tests": 11,
+  "html_sha256": "0924ee827ee3a883ddc57e4b62a6ef822d9cad7fc0a7d9f957994876cd4aea60",
+  "kotlin_js_sha256": "18dfee3321bc11ca13cdbdde5731ff0f662df5ec20e4c1bc7eb641c624c05e5c",
+  "accelerated_offline": [
+    {
+      "engine": "chromium",
+      "rounds": 216,
+      "duos": 108,
+      "solo": 108,
+      "best": 5000,
+      "passes": 5400,
+      "stored": true,
+      "bytes": 197,
+      "calls": {
+        "target": 17248,
+        "pointsAt": 2800,
+        "syncedAt": 6080,
+        "caughtAt": 20000,
+        "press": 3040,
+        "accuracy": 432,
+        "ticketAt": 2160,
+        "scoreAt": 2376,
+        "syncsAt": 2160,
+        "finish": 216
+      }
+    },
+    {
+      "engine": "firefox",
+      "rounds": 216,
+      "duos": 108,
+      "solo": 108,
+      "best": 5000,
+      "passes": 5400,
+      "stored": true,
+      "bytes": 197,
+      "calls": {
+        "target": 17248,
+        "pointsAt": 2800,
+        "syncedAt": 6080,
+        "caughtAt": 20000,
+        "press": 3040,
+        "accuracy": 432,
+        "ticketAt": 2160,
+        "scoreAt": 2376,
+        "syncsAt": 2160,
+        "finish": 216
+      }
+    },
+    {
+      "engine": "webkit",
+      "rounds": 216,
+      "duos": 108,
+      "solo": 108,
+      "best": 5000,
+      "passes": 5400,
+      "stored": true,
+      "bytes": 197,
+      "calls": {
+        "target": 17248,
+        "pointsAt": 2800,
+        "syncedAt": 6080,
+        "caughtAt": 20000,
+        "press": 3040,
+        "accuracy": 432,
+        "ticketAt": 2160,
+        "scoreAt": 2376,
+        "syncsAt": 2160,
+        "finish": 216
+      }
+    }
+  ],
+  "viewport_sizes_per_engine": 19,
+  "audience_rounds_per_engine": 6,
+  "physical_gamepad_tested": false,
+  "public_field_tested": false
+}
